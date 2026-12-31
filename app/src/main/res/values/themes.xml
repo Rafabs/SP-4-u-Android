@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.SP4u" parent="Theme.Material3.Light.NoActionBar">
+        <!-- Cor primária: vermelho SP -->
+        <item name="colorPrimary">@color/sp_red</item>
+        <item name="colorPrimaryVariant">@color/sp_red_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+
+        <!-- Cor secundária -->
+        <item name="colorSecondary">@color/sp_red_light</item>
+        <item name="colorOnSecondary">@color/white</item>
+
+        <!-- Fundos -->
+        <item name="android:colorBackground">@color/bg_light</item>
+        <item name="colorSurface">@color/bg_card_light</item>
+        <item name="colorOnSurface">@color/text_primary_light</item>
+
+        <!-- Texto -->
+        <item name="android:textColorPrimary">@color/text_primary_light</item>
+        <item name="android:textColorSecondary">@color/text_secondary_light</item>
+
+        <!-- Navigation Drawer -->
+        <item name="navigationViewStyle">@style/Widget.SP4u.NavigationView</item>
+    </style>
+
+    <style name="Widget.SP4u.NavigationView" parent="Widget.Material3.NavigationView">
+        <item name="itemIconTint">@color/sp_red</item>
+        <item name="itemTextColor">@color/text_primary_light</item>
+    </style>
+
+    <style name="Theme.SP4u.Splash" parent="Theme.SP4u">
+        <item name="android:windowBackground">@color/bg_dark</item>
+        <item name="android:statusBarColor">@color/bg_dark</item>
+        <item name="android:navigationBarColor">@color/bg_dark</item>
+    </style>
+</resources>

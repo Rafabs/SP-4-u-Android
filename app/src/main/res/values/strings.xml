@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sampa 4u</string>
+    <string name="app_slogan">Mobilidade urbana de São Paulo</string>
+    <string name="desc_logo">Logo do Sampa 4u</string>
+    <string name="nav_home">Início</string>
+    <string name="map_rede">Mapa da Rede</string>
+    <string name="olho_vivo">Olho Vivo</string>
+    <string name="nav_news">Notícias</string>
+    <string name="nav_aqi">Qualidade do Ar</string>
+    <string name="nav_explore">Explore SP</string>
+    <string name="open_drawer">Abrir menu</string>
+    <string name="close_drawer">Fechar menu</string>
+
+    <string name="aviso_artesp_completo">
+        Em estrita conformidade com as competências legais e atribuições fiscalizatórias da Agência Reguladora de Serviços Públicos Delegados de Transporte do Estado de São Paulo (ARTESP), informamos que, a partir de <b>03/09/2026</b>, os dados e status fornecidos por esta API contemplam <b>exclusivamente as concessionárias e linhas metroferroviárias sob fiscalização e regulação direta da ARTESP</b> (malha delegada). Os dados operacionais das linhas geridas diretamente por empresas públicas estaduais não integram mais a camada de dados exposta por este portal. Para solicitações, consultas ou informações sobre as demais linhas, os interessados devem acionar diretamente os canais oficiais e as Ouvidorias dos respectivos órgãos e operadoras responsáveis:\n\n• Companhia do Metropolitano de São Paulo (Metrô): www.metro.sp.gov.br / Ouvidoria e SIC\n• Companhia Paulista de Trens Metropolitanos (CPTM): www.cptm.sp.gov.br / Ouvidoria e SIC
+    </string>
+
+    <!-- Olho Vivo UI Strings -->
+    <string name="hint_search_line">Buscar linha ou letreiro (ex: 8000)</string>
+    <string name="desc_clear_search">Limpar busca</string>
+    <string name="examples_label">Exemplos:</string>
+    <string name="title_results">Linhas Encontradas</string>
+    <string name="desc_close_results">Fechar resultados</string>
+    <string name="empty_results">Nenhuma linha encontrada.\nTente outro número ou nome.</string>
+    <string name="desc_toggle_stops">Alternar paradas</string>
+    <string name="desc_my_location">Minha localização</string>
+    <string name="desc_close_line">Fechar linha</string>
+    <string name="btn_invert_direction">Inverter Sentido</string>
+    <string name="btn_fit_map">Enquadrar</string>
+    <string name="desc_refresh_now">Atualizar agora</string>
+    <string name="msg_vehicles_monitored">%1$d veículos em operação</string>
+    <string name="msg_no_vehicles_monitored">Nenhum veículo em circulação no momento</string>
+    <string name="msg_searching_vehicles">Buscando veículos em operação…</string>
+    <string name="msg_stops_shown">Paradas exibidas</string>
+    <string name="msg_stops_hidden">Paradas ocultadas</string>
+    <string name="msg_no_route_to_fit">Nenhum trajeto ou veículo para enquadrar</string>
+    <string name="msg_opposite_direction_not_found">Sentido oposto não encontrado</string>
+    <string name="msg_connection_error">Erro de conexão ao buscar linhas</string>
+    <string name="msg_min_chars">Digite pelo menos 3 caracteres</string>
+    <string name="msg_auth_failed">Falha na autenticação da SPTrans</string>
+    <string name="msg_line_not_found">Linha não encontrada</string>
+    <string name="msg_location_not_found">Sua localização ainda não foi detectada</string>
+    <string name="skip_intro">Toque para pular</string>
+    <string name="desc_logo_operadora">Logo da operadora</string>
+    <string name="title_detalhes_ocorrencia">Detalhes da Ocorrência</string>
+    <string name="btn_entendi">Entendi</string>
+    <string name="sem_detalhes_ocorrencia">Nenhum detalhe adicional informado pela operadora neste momento.</string>
+    <string name="atualizado_ha_format">Atualizado %1$s</string>
+
+    <!-- Detalhe de Estações e Transferências -->
+    <string name="desc_ver_estacoes">Ver estações e transferências</string>
+    <string name="desc_fechar_estacoes">Fechar lista de estações</string>
+    <string name="filtro_todas_estacoes">Todas</string>
+    <string name="filtro_com_transferencias">Com transferências</string>
+    <string name="resumo_estacoes_format">%1$d estações • %2$d com transferência</string>
+    <string name="badge_acesso_livre">Acesso livre</string>
+    <string name="badge_bifurcacao">Bifurcação</string>
+    <string name="estacoes_vazio">Nenhuma estação encontrada para este filtro.</string>
+    <string name="linha_sem_estacoes">Estações não disponíveis para esta linha.</string>
+    <string name="desc_conexao_linha">Ir para %1$s</string>
+</resources>
