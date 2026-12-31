@@ -15,5 +15,6 @@
 local.properties
 app/src/main/java/com/rafabs/sp4u/data/remote/Secrets.kt
 .env
+
 .env.example
 debug.keystore

@@ -59,4 +59,42 @@
     <string name="estacoes_vazio">Nenhuma estação encontrada para este filtro.</string>
     <string name="linha_sem_estacoes">Estações não disponíveis para esta linha.</string>
     <string name="desc_conexao_linha">Ir para %1$s</string>
+
+    <!-- Legenda de Qualidade do Ar (AQI) -->
+    <string name="aqi_legend_title">Índice de Qualidade do Ar</string>
+    <string name="aqi_legend_toggle_expand">Mostrar legenda de cores</string>
+    <string name="aqi_legend_toggle_collapse">Ocultar legenda de cores</string>
+    <string name="aqi_legend_good">Boa</string>
+    <string name="aqi_legend_moderate">Moderada</string>
+    <string name="aqi_legend_sensitive">Grupo sensível</string>
+    <string name="aqi_legend_unhealthy">Insalubre</string>
+    <string name="aqi_legend_very_unhealthy">Muito insalubre</string>
+    <string name="aqi_legend_hazardous">Perigosa</string>
+    <string name="aqi_legend_unavailable">Indisponível</string>
+    <string name="aqi_status_sensitive_full">Insalubre para sensíveis</string>
+    <string name="aqi_status_unavailable_full">Dados indisponíveis</string>
+    <string name="aqi_range_good">0–50</string>
+    <string name="aqi_range_moderate">51–100</string>
+    <string name="aqi_range_sensitive">101–150</string>
+    <string name="aqi_range_unhealthy">151–200</string>
+    <string name="aqi_range_very_unhealthy">201–300</string>
+    <string name="aqi_range_hazardous">301+</string>
+    <string name="aqi_range_unavailable">--</string>
+    <string name="aqi_tip_good">Ar limpo, ideal para atividades ao ar livre.</string>
+    <string name="aqi_tip_moderate">Aceitável; pessoas muito sensíveis devem moderar esforços.</string>
+    <string name="aqi_tip_sensitive">Crianças, idosos e asmáticos devem evitar esforço intenso fora.</string>
+    <string name="aqi_tip_unhealthy">Todos podem sentir desconforto; reduza atividades externas.</string>
+    <string name="aqi_tip_very_unhealthy">Risco elevado à saúde; evite esforços ao ar livre.</string>
+    <string name="aqi_tip_hazardous">Alerta grave; permaneça em ambientes fechados.</string>
+    <string name="aqi_tip_unavailable">Estação sem leitura recente no momento.</string>
+    <string name="aqi_legend_tap_hint">Toque em uma cor ou estação para ver detalhes</string>
+    <string name="aqi_desc_close_station">Fechar detalhes da estação</string>
+    <string name="aqi_snippet_format">AQI: %1$d - %2$s</string>
+    <string name="aqi_legend_item_desc">%1$s, faixa %2$s</string>
+    <string name="aqi_tick_0">0</string>
+    <string name="aqi_tick_50">50</string>
+    <string name="aqi_tick_100">100</string>
+    <string name="aqi_tick_150">150</string>
+    <string name="aqi_tick_200">200</string>
+    <string name="aqi_tick_300">300+</string>
 </resources>
