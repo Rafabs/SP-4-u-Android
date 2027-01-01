@@ -18,3 +18,6 @@ app/src/main/java/com/rafabs/sp4u/data/remote/Secrets.kt
 
 .env.example
 debug.keystore
+debug.keystore.base64
+.aistudio/
+public/assets/aistudio/.env*
