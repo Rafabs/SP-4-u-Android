@@ -78,4 +78,12 @@
     <color name="splash_version_bg">#1AFFFFFF</color>
     <color name="splash_version_stroke">#26FFFFFF</color>
     <color name="splash_version_text">#B3FFFFFF</color>
+
+    <!-- Ícone adaptativo do aplicativo -->
+    <color name="ic_launcher_burgundy_start">#B3001E</color>
+    <color name="ic_launcher_burgundy_end">#6B0012</color>
+    <color name="ic_launcher_light_sheen">#1FFFFFFF</color>
+    <color name="ic_launcher_graphite_start">#2B2D32</color>
+    <color name="ic_launcher_graphite_end">#121316</color>
+    <color name="ic_launcher_dark_accent">#26D40000</color>
 </resources>

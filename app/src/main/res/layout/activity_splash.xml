@@ -52,15 +52,15 @@
             android:id="@+id/logoFrame"
             android:layout_width="116dp"
             android:layout_height="116dp"
-            android:background="@drawable/bg_splash_logo_frame"
-            android:padding="20dp">
+            android:background="@drawable/bg_sp4u_logo_card"
+            android:padding="22dp">
 
             <ImageView
                 android:id="@+id/ivSplashLogo"
                 android:layout_width="match_parent"
                 android:layout_height="match_parent"
                 android:contentDescription="@string/desc_logo"
-                android:src="@drawable/cor_unitaria_branco_original" />
+                android:src="@drawable/ic_sp4u_mark" />
 
         </FrameLayout>
 

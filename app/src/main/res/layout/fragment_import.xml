@@ -7,14 +7,22 @@
     android:background="?attr/colorSurface"
     android:padding="32dp">
 
-    <!-- Logo / Badge -->
-    <ImageView
-        android:layout_width="320dp"
-        android:layout_height="120dp"
-        android:layout_marginEnd="12dp"
-        android:src="@drawable/fundo_branco_estendido"
-        android:contentDescription="Logo Sampa 4u"
-        android:scaleType="centerInside"/>
+    <!-- Logo / Badge (segue o mesmo padrão bordô no claro e grafite no escuro) -->
+    <FrameLayout
+        android:layout_width="104dp"
+        android:layout_height="104dp"
+        android:layout_marginBottom="20dp"
+        android:background="@drawable/bg_sp4u_logo_card"
+        android:padding="20dp">
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:src="@drawable/ic_sp4u_mark"
+            android:contentDescription="@string/desc_logo"
+            android:scaleType="fitCenter" />
+
+    </FrameLayout>
 
     <TextView
         android:layout_width="wrap_content"

@@ -50,7 +50,7 @@ android {
         minSdk = 26
         targetSdk = 36
         versionCode = 3
-        versionName = "26.11.2"
+        versionName = "27.01.1"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         buildConfigField("String", "WAQI_TOKEN", secretValue("WAQI_TOKEN"))
         buildConfigField("String", "OLHOVIVO_TOKEN", secretValue("OLHOVIVO_TOKEN"))

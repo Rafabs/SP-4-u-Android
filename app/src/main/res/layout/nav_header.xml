@@ -2,7 +2,7 @@
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="155dp"
-    android:background="#1A0000"
+    android:background="@drawable/bg_sp4u_header"
     android:gravity="bottom"
     android:orientation="vertical"
     android:padding="24dp">
@@ -15,12 +15,12 @@
         android:layout_marginBottom="8dp">
 
         <ImageView
-            android:layout_width="80dp"
-            android:layout_height="60dp"
-            android:layout_marginEnd="10dp"
-            android:src="@drawable/fundo_preto_estendido"
-            android:contentDescription="Logo Sampa 4u"
-            android:scaleType="centerInside"/>
+            android:layout_width="52dp"
+            android:layout_height="52dp"
+            android:layout_marginEnd="14dp"
+            android:src="@drawable/ic_sp4u_mark"
+            android:contentDescription="@string/desc_logo"
+            android:scaleType="fitCenter"/>
 
         <LinearLayout
             android:layout_width="wrap_content"
