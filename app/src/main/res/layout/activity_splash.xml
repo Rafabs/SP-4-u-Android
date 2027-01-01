@@ -4,74 +4,182 @@
     android:id="@+id/splashRoot"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@color/bg_dark">
+    android:background="@color/bg_dark"
+    android:clickable="true"
+    android:focusable="true">
 
-    <!-- Animação Lottie do Mosaico, Linhas de Metrô e Skyline -->
+    <!-- Animação Lottie: Mosaico Paulista, Linhas de Metrô e Skyline de SP -->
     <com.airbnb.lottie.LottieAnimationView
         android:id="@+id/lottieView"
         android:layout_width="0dp"
         android:layout_height="0dp"
-        app:lottie_rawRes="@raw/intro_sp"
+        android:scaleType="fitCenter"
         app:lottie_autoPlay="true"
         app:lottie_loop="false"
-        app:layout_constraintTop_toTopOf="parent"
+        app:lottie_rawRes="@raw/intro_sp"
+        app:lottie_speed="1.15"
         app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent" />
+        app:layout_constraintTop_toTopOf="parent" />
 
-    <!-- Container central com Logo e Título revelados no clímax da animação -->
+    <!-- Halo radial suave vermelho atrás do emblema -->
+    <View
+        android:id="@+id/viewAmbientGlow"
+        android:layout_width="280dp"
+        android:layout_height="280dp"
+        android:background="@drawable/bg_splash_glow"
+        app:layout_constraintBottom_toBottomOf="@id/brandContainer"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/brandContainer" />
+
+    <!-- Bloco central com monograma emoldurado, título, faixa das linhas e slogan -->
     <LinearLayout
-        android:id="@+id/logoContainer"
+        android:id="@+id/brandContainer"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:gravity="center_horizontal"
         android:orientation="vertical"
-        android:alpha="0"
-        app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintBottom_toBottomOf="parent"
+        android:paddingHorizontal="24dp"
+        app:layout_constraintBottom_toTopOf="@id/footerContainer"
+        app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent">
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.52">
 
-        <ImageView
-            android:id="@+id/ivSplashLogo"
-            android:layout_width="100dp"
-            android:layout_height="100dp"
-            android:contentDescription="@string/desc_logo"
-            android:src="@drawable/cor_unitaria_branco_original" />
+        <FrameLayout
+            android:id="@+id/logoFrame"
+            android:layout_width="116dp"
+            android:layout_height="116dp"
+            android:background="@drawable/bg_splash_logo_frame"
+            android:padding="20dp">
+
+            <ImageView
+                android:id="@+id/ivSplashLogo"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:contentDescription="@string/desc_logo"
+                android:src="@drawable/cor_unitaria_branco_original" />
+
+        </FrameLayout>
 
         <TextView
             android:id="@+id/tvSplashTitle"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:layout_marginTop="16dp"
+            android:layout_marginTop="22dp"
+            android:letterSpacing="0.05"
             android:text="@string/app_name"
             android:textColor="@color/white"
-            android:textSize="26sp"
-            android:textStyle="bold"
-            android:letterSpacing="0.04" />
+            android:textSize="30sp"
+            android:textStyle="bold" />
+
+        <!-- Faixa assinatura com as 7 cores clássicas da malha de SP -->
+        <LinearLayout
+            android:id="@+id/layoutLineStrip"
+            android:layout_width="168dp"
+            android:layout_height="4dp"
+            android:layout_marginTop="12dp"
+            android:orientation="horizontal">
+
+            <View
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="@color/linha1_azul" />
+
+            <View
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_marginStart="2dp"
+                android:layout_weight="1"
+                android:background="@color/linha2_verde" />
+
+            <View
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_marginStart="2dp"
+                android:layout_weight="1"
+                android:background="@color/linha3_vermelha" />
+
+            <View
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_marginStart="2dp"
+                android:layout_weight="1"
+                android:background="@color/linha4_amarela" />
+
+            <View
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_marginStart="2dp"
+                android:layout_weight="1"
+                android:background="@color/linha5_lilas" />
+
+            <View
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_marginStart="2dp"
+                android:layout_weight="1"
+                android:background="@color/linha6_laranja" />
+
+            <View
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_marginStart="2dp"
+                android:layout_weight="1"
+                android:background="@color/linha7_rubi" />
+
+        </LinearLayout>
 
         <TextView
             android:id="@+id/tvSplashSubtitle"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:layout_marginTop="4dp"
+            android:layout_marginTop="12dp"
+            android:gravity="center"
+            android:letterSpacing="0.06"
             android:text="@string/app_slogan"
-            android:textColor="#AAFFFFFF"
-            android:textSize="13sp"
-            android:letterSpacing="0.06" />
+            android:textColor="@color/splash_subtitle"
+            android:textSize="13sp" />
 
     </LinearLayout>
 
-    <TextView
-        android:id="@+id/tvToquePular"
+    <!-- Rodapé com selo de versão e dica para pular -->
+    <LinearLayout
+        android:id="@+id/footerContainer"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginBottom="24dp"
-        android:text="@string/skip_intro"
-        android:textColor="#55FFFFFF"
-        android:textSize="11sp"
+        android:layout_marginBottom="20dp"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
         app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent" />
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <TextView
+            android:id="@+id/tvSplashVersion"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_splash_version_pill"
+            android:letterSpacing="0.08"
+            android:paddingHorizontal="12dp"
+            android:paddingVertical="4dp"
+            android:textColor="@color/splash_version_text"
+            android:textSize="11sp" />
+
+        <TextView
+            android:id="@+id/tvToquePular"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:contentDescription="@string/desc_splash_skip"
+            android:letterSpacing="0.04"
+            android:text="@string/skip_intro"
+            android:textColor="@color/splash_hint"
+            android:textSize="11sp" />
+
+    </LinearLayout>
 
 </androidx.constraintlayout.widget.ConstraintLayout>

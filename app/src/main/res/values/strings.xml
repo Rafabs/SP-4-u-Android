@@ -97,4 +97,8 @@
     <string name="aqi_tick_150">150</string>
     <string name="aqi_tick_200">200</string>
     <string name="aqi_tick_300">300+</string>
+
+    <!-- Splash -->
+    <string name="splash_version_format">v%1$s</string>
+    <string name="desc_splash_skip">Toque na tela para pular a apresentação</string>
 </resources>

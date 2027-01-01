@@ -67,4 +67,15 @@
     <color name="aqi_very_unhealthy">#660099</color>
     <color name="aqi_hazardous">#7E0023</color>
     <color name="aqi_unavailable">#9E9E9E</color>
+
+    <!-- Tela de abertura (Splash) -->
+    <color name="splash_glow_center">#47D40000</color>
+    <color name="splash_glow_mid">#18D40000</color>
+    <color name="splash_logo_frame_fill">#D6181818</color>
+    <color name="splash_logo_frame_stroke">#38FFFFFF</color>
+    <color name="splash_subtitle">#C8FFFFFF</color>
+    <color name="splash_hint">#80FFFFFF</color>
+    <color name="splash_version_bg">#1AFFFFFF</color>
+    <color name="splash_version_stroke">#26FFFFFF</color>
+    <color name="splash_version_text">#B3FFFFFF</color>
 </resources>
